@@ -8,12 +8,12 @@
 
 ## About This Repository
 
-This private repository is created for my college assignment on **GitHub Fundamentals and Repository Creation**.
+This public repository is created for my college assignment on **GitHub Fundamentals and Repository Creation**.
 
 ## Tasks Completed
 
 1. Created a GitHub account (`coderyash777`).
-2. Created a new private repository named `GitHub-Assignment`.
+2. Created a new public repository named `GitHub-Assignment`.
 3. Uploaded three files to the repository.
 4. Added this `README.md` file with my name and assignment details.
 
