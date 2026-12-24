@@ -1,0 +1,10 @@
+Short notes on GitHub basics
+
+1. Git is a version control tool. It keeps a record of every change in a project.
+2. GitHub is a website where Git projects are stored online.
+3. Repository (repo) = online project folder with files and full history.
+4. Commit = a saved change with a short message.
+5. Branch = a separate copy to try changes safely. Main is the default branch.
+6. Pull Request = asking to merge changes after review.
+7. README.md = the introduction page of a repository.
+8. A repository can be Public (everyone can see) or Private (only selected people).
